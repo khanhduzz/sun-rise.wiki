@@ -18,7 +18,13 @@
    git remote set-url origin new.git.url/here
 ```
 
-In there: `new.git.url/here` is your Github repository url
+In there: `new.git.url/here` is your Github repository url(maybe something like this):
+```
+https://github.com/khanhduzz/python-miniAI.git
+
+git remote set-url origin https://github.com/khanhduzz/python-miniAI.git
+```
+
 ### IV. That's good! You now change the remote form sun-rise to your new repository!!!
 - You can change your code, add to git, commit and push to your new repo.
 And after run:
@@ -28,3 +34,5 @@ And after run:
 ```
 
 Check your repository and see the result 🔥🔥🔥🔥🔥
+
+**But remember, the pipeline will maybe failed due to environment variable problem in your Github account, but the code still works!**

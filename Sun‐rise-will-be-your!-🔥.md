@@ -1,4 +1,4 @@
-# This is the guild line for take the sun-rise
+# This is the guideline for take the sun-rise
 ### I. Create your own Github repository:
 - Go to Github account
 - Go to repository
